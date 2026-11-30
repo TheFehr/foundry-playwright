@@ -488,9 +488,10 @@
     "system": "dnd5e",
     "systemMinor": "5.3",
     "systemVersion": "5.3.3",
-    "status": "pending",
-    "timestamp": "2026-11-27T13:57:05.873Z",
-    "notes": "Automated detection. Run verification: `npm run verify:local -- --docker --version 14.371 --system dnd5e --system-minor 5.3 --update-registry --git-commit`"
+    "status": "stable",
+    "timestamp": "2026-11-30T05:10:26.222Z",
+    "notes": "Verified locally with dnd5e v5.3.3.",
+    "verifiedWith": "1.8.4"
   },
   {
     "fvtt": "14.371",
